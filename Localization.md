@@ -1,0 +1,3 @@
+Besides supporting multiple languages, you are able to modify the language file saved to the config folder. This will allow you to fine-tune every message sent by the plugin to players, and some to the console. For example, if you want to mask the name of our plugin and make it print the name of your server, this can be done through the localization file.
+
+I will admit however, with this being a fork of the original, I do not actively support languages other than English anymore. But if you would like to provide a localization for me, submit a pull request and I will review it.
