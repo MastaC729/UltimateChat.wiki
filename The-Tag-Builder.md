@@ -64,7 +64,7 @@ Note: Tags are order-specific; there is no hierarchy as to how they are arranged
 Each tag has a list of settings it can use:
 * click-cmd: Provide a command here without the slash (/) to run a command when the player clicks on that part of the message.
 * format: This is where the magic happens. Place text, formatting tags, spaces, and replacers here to create the tag that the tag builder will use to generate the transformed message.
-* 
-*
-*
-*
+* hide-in-worlds: This tag will be hidden in the specified worlds, acting as a blacklist.
+* hover-messages: Messages to be displayed when the player hovers over the tag.
+* permission: Only players with the given permission node can see the tag.
+* show-in-worlds: This tag will only show in the specified worlds, acting as a whitelist.
