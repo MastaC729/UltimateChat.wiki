@@ -32,5 +32,5 @@ NOTE: uchat.admin grants the following permission nodes:
 * chat.color.magic (the &k formatter)
 * chat.mention
 * cmd.*
-* channel.*.*
+* channel.\*.\*
 * uchat.*
