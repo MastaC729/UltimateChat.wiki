@@ -8,24 +8,39 @@ Let's examine the default tag builder shipped with the plugin:
 <BR><BR>
 Based on the default configuration of each tag:
 <BR><BR>
-    `ch-tags {
-        click-cmd="ch {ch-alias}"
-        format="{ch-color}[{ch-alias}]&r"
-        hover-messages=[
-            "&3Channel name: {ch-color}{ch-name}",
-            "&bClick to join this channel"
-        ]
-    }
-    message {
-        format="{ch-color}{message}"
-    }
-    nickname {
-        format=" {nickname}"
-        hover-messages=[
-            "&3Player: &f{playername}",
-            "&3Money: &7{balance}"
-        ]
-    }`
+    `ch-tags {<BR>
+        click-cmd="ch {ch-alias}"<BR>
+        format="{ch-color}[{ch-alias}]&r"<BR>
+        hover-messages=[<BR>
+            "&3Channel name: {ch-color}{ch-name}",<BR>
+            "&bClick to join this channel"<BR>
+        ]<BR>
+    }<BR>
+    message {<BR>
+        format="{ch-color}{message}"<BR>
+    }<BR>
+    nickname {<BR>
+        format=" {nickname}"<BR>
+        hover-messages=[<BR>
+            "&3Player: &f{playername}",<BR>
+            "&3Money: &7{balance}"<BR>
+        ]<BR>
+    }<BR>
+    prefix_group {<BR>
+        format="{option_prefix}"<BR>
+        hover-messages=[<BR>
+            "&3Rank: &f{option_display_name}"<BR>
+        ]<BR>
+    }<BR>
+    suffix_group {<BR>
+        format="{option_suffix}"<BR>
+    }<BR>
+    world {<BR>
+        format="&7[{world}]&r"<BR>
+        hover-messages=[<BR>
+            "&7Sent from world {world}"<BR>
+        ]<BR>
+    }`<BR>
 <BR><BR>
 This tag builder would print the following message to a channel if the 
 In this case, each of these tags provides its own different piece of information to the message sent in the channel. The world tag, for instance, displays the world name as per in the world tag found in the config:
