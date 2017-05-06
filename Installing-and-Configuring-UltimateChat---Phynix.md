@@ -9,6 +9,8 @@ After downloading Nucleus, save it to your mods or plugins folder, depending on 
 
 Configuration of this plugin is honestly pretty janky; sorry. But with the right knowledge, you can get this plugin to do some pretty cool schtuff with regards to chat channels, message formatting, and message automation that some of the other plugins are not (yet) able to do.
 
+Note: Whenever this information refers to formatting settings, you are able to use formatting codes with the & symbol. (e.g. &1, &k, &m etc.)
+
 ### The main plugin file (config.conf)
 
 This is where most of the plugin settings exist, and all tag settings for the tag builder are stored here as well. Here is a detailed list of what every configuration node in this plugin does:
@@ -29,9 +31,31 @@ This plugin has some basic broadcast functionality, and these setting control th
 * console-tag: This will be appended to the beginning of messages whenever a console tries to send a message to a channel.
 * default-channel: Set to global by default, but can be set to any valid channel name or alias.
 * default-tag-builder: This is used when the plugin does not have its own custom tag builder. See the Tag Builder page for more information on how to use this.
-*
-*
+* players-can-ignore-channels: Set to false by default, this setting was put in place to prevent players from ignoring channels. To reenable that functionality, set this to true. However, players will still need the uchat.admin.ignoreoverride.[channel name or alias] permission to ignore that channel (or uchat.admin.ignoreoverride to ignore all channels)
+* remove-from-chat: Removes the string(s) specified in this setting from any chat message. Separate entries with commas, and surround each entry in double quotes like in the config.
+* spy-format: Chat spy format for the social spy (see the Commands page for the function of the social spy)
+* umsg-cmd-aliases: This sets the alias(es) for sending unformatted messages from the server to players.
+
+#### Mention Settings
+Functionality for this coming soon!
+* color-template: 
+* enable: Setting this to false will disable mentions.
+* hover-message: 
+* playsound: 
+
+#### Tag Settings
+See the Tag Builder page for more information on this part of the config.
+
+#### Tell Settings
+This plugin also has its own /tell command that, like the broadcast command, will override any existing tell commands. (see the Commands page for more information on the command)
+* cmd-aliases: This sets the aliases for the command to use. Additionally, it will overwrite any other tell commands that exist, including ones from Nucleus. The plugin, by default, will overwrite tell, t, w, m, msg, private, and priv.
+* enable: Setting this to false will disable UltimateChat's tell command, as well as the override of other tell commands.
+* format: Since the suffix of the message is the message itself, you can provide formatting here if you wish to provide formatting before and after the message.
+* hover-messages: You can provide a message here to show when the player hovers over the tell message with his/her mouse.
+* prefix: This will set the prefix for the tell message.
 
 #### Miscellaneous Settings
 * "_config-version": Do not mess with this unless you would like your config to be deleted, ya dangus.
 * debug-messages: Currently not in use, but this will in the future enable the plugin to print the debug messages placed throughout the code.
+* hooks: Plugin hooks for each plugin UltimateChat supports can be enabled/disabled here. This will be removed in the future in favor of dynamic plugin hook loading.
+* language: Set this to the language you would like to use with the plugin. Languages currently supported: EN-US, PT-BR, FR, and RU.
