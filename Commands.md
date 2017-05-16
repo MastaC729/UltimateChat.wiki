@@ -3,7 +3,7 @@ Below are the commands for this plugin. Some commands live under multiple aliase
 
 | Command | Description | Permission |
 ----------|-------------|------------|
-| /ch \<channel\> | Join the channel with the name or alias [channel] |channel.[channel].send OR channel.[channel]
+| /ch \<channel\> | Join the channel with the name or alias [channel] |uchat.channel.[channel].send OR uchat.channel.[channel]
 | /\<channel\> \<message\> | Send a message to [channel] without joining it | channel.[channel].send |
 | /tell \<player\> | Lock/Unlock a private channel with a player | uchat.cmd.tell |
 | /tell \<player\> \<message\> | Send private message to player | uchat.cmd.tell |
