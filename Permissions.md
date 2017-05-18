@@ -20,7 +20,7 @@ Listed here is every permission node checked by this plugin.
 | uchat.cmd.reload | /chat reload |
 | uchat.cmd.create | /chat create \<channel\> \<alias\> \<color\> |
 | uchat.channel.[channel].send | Send messages to channel [channel]. |
-| uchat.channel.[channel].receive | Receive messages from channel [channel]. (NOT WORKING YET) |
+| uchat.channel.[channel].receive | Receive messages from channel [channel]. |
 | uchat.channel.[channel] | Send and receive messages to and from channel [channel]. |
 | uchat.admin | Grants permission for a variety of nodes, both from UltimateChat and from other plugins |
 | any-name-perm.custom-tag | Used to grant permission to specific tags in the tag builder if a permission node is specified. This will be changed in the future to uchat.tag.[tag_name]. |
